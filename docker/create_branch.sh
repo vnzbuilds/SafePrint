@@ -58,7 +58,7 @@ echo "╠═══════════════════════�
 echo "║                                                               ║"
 echo "║ Tell the other developer to run:                              ║"
 echo "║                                                               ║"
-echo "║   git clone git@github.com:vincentperezzz/SafePrint.git      ║"
+echo "║   git clone git@github.com:vnzbuilds/SafePrint.git           ║"
 echo "║   cd SafePrint                                                ║"
 echo "║   git checkout Admin-Vendo-Redesign                          ║"
 echo "║   ./docker/setup.sh                                          ║"

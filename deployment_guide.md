@@ -8,7 +8,7 @@ This guide covers installation, local development, and production deployment of 
 
 1. Clone the repository:
    ```
-   git clone https://github.com/vincentperezzz/SafePrint.git
+   git clone https://github.com/vnzbuilds/SafePrint.git
    ```
 
 2. Navigate to the project directory:

@@ -20,7 +20,7 @@ This Docker setup provides:
 
 1. **Clone the repository** (checkout the Admin Vendo Redesign branch):
    ```bash
-   git clone git@github.com:vincentperezzz/SafePrint.git
+   git clone git@github.com:vnzbuilds/SafePrint.git
    cd SafePrint
    git checkout Admin-Vendo-Redesign
    ```
