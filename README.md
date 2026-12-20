@@ -1,5 +1,7 @@
 # SafePrint
 
+![SafePrint: privacy-focused printing vendo system](docs/banner.webp)
+
 **Privacy-Focused Printing Vendo System**
 
 📦 [Deployment Guide](deployment_guide.md)
